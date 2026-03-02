@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Directorio Mágico - Pokemon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="pokemon-theme">
+
+    <nav class="main-nav">
+        <a href="index.html" class="nav-btn">Harry Potter</a>
+        <a href="pokemon.html" class="nav-btn active">Pokemon</a>
+        <a href="hoja-de-vida.html" class="nav-btn">Hoja de Vida</a>
+    </nav>
+
+    <div class="header-container">
+        <h1>Directorio Pokemon</h1>
+        <p>¡Hazte con todos! Explora las estadísticas base.</p>
+
+        <div class="filters">
+            <select id="type-select" class="house-dropdown">
+                <option value="All">Todos los Tipos</option>
+                <!-- Tipos se cargarán dinámicamente -->
+            </select>
+        </div>
+    </div>
+
+    <div id="pokemon-list-container" class="list-container"></div>
+
+    <script src="pokemon.js"></script>
+</body>
+
+</html>

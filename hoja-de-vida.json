@@ -1,0 +1,66 @@
+{
+    "personal_info": {
+        "name": "Alejandro Sanmiguel Herrera",
+        "photo": "perfil.jpg",
+        "title": "ESTUDIANTE DE INGENIERIA DE SISTEMAS",
+        "profile": "Estudiante de Ingeniería de Sistemas de 8vo semestre en la Universidad Santiago de Cali, enfocado en el desarrollo de soluciones tecnológicas innovadoras. Me caracterizo por mi capacidad de resolución de problemas, liderazgo positivo y una fuerte orientación al trabajo en equipo. Busco mi primera oportunidad profesional para aportar mi entusiasmo, adaptabilidad y sólidos conocimientos técnicos en un entorno dinámico y de crecimiento constante.",
+        "email": "alejosnami2907@gmail.com",
+        "phone": "+57 321 275 9617",
+        "location": "Cali, Colombia",
+        "links": [
+            {
+                "label": "GitHub",
+                "url": "#"
+            },
+            {
+                "label": "LinkedIn",
+                "url": "#"
+            }
+        ]
+    },
+    "experience": [],
+    "education": [
+        {
+            "institution": "Universidad Santiago de Cali",
+            "degree": "Ingeniería de Sistemas (8vo Semestre)",
+            "period": "En curso"
+        },
+        {
+            "institution": "SENA",
+            "degree": "Técnico en Informática y Diseño Web",
+            "period": "Finalizado"
+        }
+    ],
+    "skills": [
+        {
+            "name": "Trabajo en Equipo",
+            "level": 95
+        },
+        {
+            "name": "Liderazgo Positivo",
+            "level": 90
+        },
+        {
+            "name": "Resolución de Problemas",
+            "level": 98
+        },
+        {
+            "name": "Comunicación Asertiva",
+            "level": 92
+        },
+        {
+            "name": "Adaptabilidad al Cambio",
+            "level": 95
+        }
+    ],
+    "languages": [
+        {
+            "name": "Español",
+            "level": "Nativo"
+        },
+        {
+            "name": "Inglés",
+            "level": "B2 - Intermedio Alto"
+        }
+    ]
+}

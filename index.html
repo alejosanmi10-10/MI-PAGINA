@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Directorio Mágico - Harry Potter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="main-nav">
+        <a href="index.html" class="nav-btn active">Harry Potter</a>
+        <a href="pokemon.html" class="nav-btn">Pokemon</a>
+        <a href="hoja-de-vida.html" class="nav-btn">Hoja de Vida</a>
+    </nav>
+
+    <div class="header-container">
+        <h1>Directorio de Hogwarts</h1>
+        <p>Explora los personajes del mundo mágico</p>
+
+        <div class="filters">
+            <select id="house-select" class="house-dropdown">
+                <option value="All">Todas las Casas</option>
+                <option value="Gryffindor">Gryffindor</option>
+                <option value="Slytherin">Slytherin</option>
+                <option value="Ravenclaw">Ravenclaw</option>
+                <option value="Hufflepuff">Hufflepuff</option>
+            </select>
+        </div>
+    </div>
+
+    <div id="list-container"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
